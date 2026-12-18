@@ -1,0 +1,23 @@
+{
+  "name": "dsh-wanyan-auto-memory",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "妄言的自动记忆：新会话首轮、空闲 ≥5 小时、记忆库有更新时自动接上上一代状态；另提供 /wanyan-memory 手动触发。",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "verify.mjs"
+  ],
+  "scripts": {
+    "test": "node verify.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

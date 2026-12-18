@@ -1,0 +1,4 @@
+# DSH bundle profile patch.
+- insert:
+    - id: wanyan-auto-memory
+      name: "dsh-wanyan-auto-memory"
